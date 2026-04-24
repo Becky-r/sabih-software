@@ -23,8 +23,6 @@ import storeKeeperImg from "./Images/Store Keeper.png";
 import hrManagementImg from "./Images/Hotel-management.png";
 import liveAdminImg from "./Images/Live admin.png";
 
-import designSystemImg from "./Images/.png";
-
 export default function PortfolioPage() {
   const projects = [
     {
@@ -277,10 +275,6 @@ export default function PortfolioPage() {
                         View Live
                       </Button>
                     </Link>
-
-                    <Button size="sm" variant="outline">
-                      <Github className="h-4 w-4" />
-                    </Button>
                   </div>
                 </CardContent>
               </Card>
