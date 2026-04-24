@@ -22,6 +22,9 @@ import avocadoErpImg from "./Images/Avocado ERP.png";
 import storeKeeperImg from "./Images/Store Keeper.png";
 import hrManagementImg from "./Images/Hotel-management.png";
 import liveAdminImg from "./Images/Live admin.png";
+import Kitecredit from "./Images/Kitecredit.png";
+import streamflow from "./Images/Stream Flow.png";
+import EduFund from "./Images/Edu-Fund.png";
 
 export default function PortfolioPage() {
   const projects = [
@@ -193,6 +196,42 @@ export default function PortfolioPage() {
       technologies: ["Real-time Analytics", "Dashboard", "Live Streaming"],
       category: "Analytics Platform",
       link: "https://live-admin-ashy.vercel.app/",
+      github: "#",
+      featured: false,
+    },
+       {
+      id: 15,
+      title: "KiteCredit - AI Agent Lending Protocol",
+      description:
+        "AI-powered lending protocol on Kite blockchain. Earn yield, build credit, borrow smart.",
+      image: Kitecredit,
+      technologies: ["Blockchain", "DeFi", "AI", "Lending Protocol"],
+      category: "FinTech / DeFi",
+      link: "https://frontend-beryl-iota-43.vercel.app/",
+      github: "#",
+      featured: false,
+    },
+        {
+      id: 16,
+      title: "StreamFlow Analytics Platform",
+      description:
+        "Advanced analytics platform for real-time data streaming, performance monitoring, and comprehensive metrics visualization.",
+      image: streamflow,
+      technologies: ["Real-time Analytics", "Data Streaming", "Dashboard"],
+      category: "Analytics Platform",
+      link: "https://stream-flow-v2.vercel.app/",
+      github: "#",
+      featured: false,
+    },
+         {
+      id: 17,
+      title: "EduFund Education Platform",
+      description:
+        "Educational funding and showcase platform connecting students, educators, and sponsors for academic opportunities and achievements.",
+      image: EduFund,
+      technologies: ["Education", "Funding Platform", "Showcase"],
+      category: "EdTech",
+      link: "https://edushowcase12.vercel.app/",
       github: "#",
       featured: false,
     },
